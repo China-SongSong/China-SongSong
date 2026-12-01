@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+## 最近写的文章
+
+- [项目工程化落地](https://github.com/China-SongSong/article-project-engineering) — 从工具使用者到工具构造者：配置驱动、模板可替换与六段链路
